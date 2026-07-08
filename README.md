@@ -1,4 +1,5 @@
 # Personal Task Manager
+<img width="1071" height="772" alt="image" src="https://github.com/user-attachments/assets/9c5c4e8f-d41d-4c79-a3bb-0ff7b7516db4" />
 
 A simple full-stack to-do list app: React (Vite) frontend + Node/Express
 backend, with tasks persisted to a JSON file. No authentication — it's
